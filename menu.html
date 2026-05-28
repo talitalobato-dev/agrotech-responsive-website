@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">AgroTech</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>   
+            </div>
+
+        </nav>
+
+        <section id="contact">
+            <h2>Contato</h2>
+            <form class="contact-form">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Mensagem:</label>
+                <textarea id="message" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section id="pricing">
+            <h2>Tabela de preços</h2>
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Preço</th>  
+                        <th>Unidade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Sensor de Umidade</td>
+                        <td>R$ 150,00</td>
+                        <td>Unidade</td>
+                    </tr>
+                    <tr>
+                        <td>Drone Agrícola</td>
+                        <td>R$ 5.000,00</td>
+                        <td>Unidade</td>
+                    </tr>
+                    <tr>
+                        <td>Software de Gestão Agrícola</td>
+                        <td>R$ 200,00/mês</td>
+                        <td>Assinatura</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </header>
+
+    <script src="script.js"></script>
+</body>
+</html>
